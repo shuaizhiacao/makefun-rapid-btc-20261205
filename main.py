@@ -4,10 +4,10 @@
 import os
 
 DEFAULT_OUTPUT_DIR = "/output"
-# Revised: shorter single path, crash-aftermath defense, invalidate after the claim.
+# Revised punch: one path, crash-aftermath defense, invalidate only after the claim.
 CALL = (
     "BTC dip-tests 42000 then bounces toward 45000 within 48h; "
-    "buyers defend the hole under 46k and hold 42k. "
+    "buyers defend the hole under 46k, hold 42k. "
     "Daily close under 41000 invalidates."
 )
 
